@@ -1,0 +1,13 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "addin",
+  "id": "144c88db-ee22-4d53-a652-acad7adeb424",
+  "author": "Lennert DG",
+  "description": {
+    "": "A lightweight sheet layout add-in for cut plans, CNC routing, laser and plasma cutting. Group parts in straight strips for manual cutting or try a compact layout. Move parts between sheets, flip the working face and preview material use before you place them.\n\nVersion 0.6.7"
+  },
+  "version": "0.6.7",
+  "runOnStartup": false,
+  "supportedOS": "windows|mac",
+  "editEnabled": true
+}
