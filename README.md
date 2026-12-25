@@ -14,6 +14,8 @@ Depending on your workflow, you can:
 
 The add-in supports both compact layouts for better material usage and straight-strip layouts for easier manual cutting.
 
+https://github.com/user-attachments/assets/bc11f6df-b3fd-466d-b5da-fcc8f43f0755
+
 ## Installation
 
 ### 1. Download Open Arrange Lite
